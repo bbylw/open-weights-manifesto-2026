@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>开放权重与人工智能领导力 | 2026 全球科技社论与联合宣言</title>
+    <meta name="description" content="2026年7月24日发表：由 OpenAI、Meta、Google、NVIDIA、Microsoft、AMD、Y Combinator 等 50+ 全球领袖联合签署的《开放权重与人工智能领导力》重磅公开信中文社论版。">
+    
+    <!-- Custom Distinctive Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="editorial-dark">
+    <!-- Grain Noise Texture Overlay -->
+    <div class="grain-overlay"></div>
+    <div class="ambient-glow"></div>
+
+    <!-- Editorial Top Masthead Bar -->
+    <div class="masthead-bar">
+        <div class="container masthead-inner">
+            <div class="masthead-meta">
+                <span class="meta-item"><i class="fa-solid fa-landmark"></i> 全球科技主权与政策联合宣言</span>
+                <span class="meta-divider">|</span>
+                <span class="meta-item"><i class="fa-regular fa-calendar"></i> 2026 年 7 月 24 日发表</span>
+            </div>
+            <div class="masthead-actions">
+                <a href="https://www.microsoft.com/en-us/corporate-responsibility/wp-content/uploads/2026/07/open-weight-models-letter-2.pdf" target="_blank" rel="noopener noreferrer" class="masthead-btn">
+                    <i class="fa-regular fa-file-pdf"></i> 微软官方原版 PDF
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navigation Header -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="#" class="brand">
+                <span class="brand-title">OPEN WEIGHTS</span>
+                <span class="brand-sub">MANIFESTO 2026</span>
+            </a>
+
+            <nav class="nav-links">
+                <a href="#editorial-hero" class="nav-item active">宣言主旨</a>
+                <a href="#bento-overview" class="nav-item">四大核心解读</a>
+                <a href="#pillars" class="nav-item">社论解构</a>
+                <a href="#comparison" class="nav-item">技术范式对比</a>
+                <a href="#signatories" class="nav-item">50+ 署名机构</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Symmetric Hero Section -->
+        <section id="editorial-hero" class="hero-section symmetric-hero">
+            <div class="container">
+                <div class="hero-center-content">
+                    <div class="issue-seal">
+                        <i class="fa-solid fa-scale-balanced"></i> 全球 50+ 科技巨头与科研机构联合声明
+                    </div>
+
+                    <h1 class="hero-display-title text-center">
+                        开放权重<span class="title-sub font-serif">与人工智能领导力</span>
+                    </h1>
+
+                    <p class="hero-lead-text text-center">
+                        “判断 AI 领导力的标准，不在于单一的前沿模型，而在于是否建立了一个强大、开放且能渗透至社会各个角落的繁荣生态。”
+                    </p>
+                    
+                    <!-- Symmetric 4-Column Stat Bar -->
+                    <div class="symmetric-stats-bar">
+                        <div class="stat-box">
+                            <div class="stat-val font-mono">50+</div>
+                            <div class="stat-lbl">科技巨头与顶尖机构联署</div>
+                        </div>
+                        <div class="stat-box">
+                            <div class="stat-val font-mono">1980s</div>
+                            <div class="stat-lbl">借鉴开源软件历史启示</div>
+                        </div>
+                        <div class="stat-box">
+                            <div class="stat-val font-mono">100%</div>
+                            <div class="stat-lbl">数据与模型主权自主掌控</div>
+                        </div>
+                        <div class="stat-box">
+                            <div class="stat-val font-mono">防御优先</div>
+                            <div class="stat-lbl">透明审计与红队安全测试</div>
+                        </div>
+                    </div>
+
+                    <div class="hero-actions text-center">
+                        <a href="#pillars" class="btn-primary">
+                            深度阅读全文社论 <i class="fa-solid fa-arrow-down-long"></i>
+                        </a>
+                        <button id="btn-copy-link" class="btn-secondary">
+                            <i class="fa-regular fa-copy"></i> 分享中文译本
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Kinetic Marquee Ticker -->
+        <section class="ticker-section">
+            <div class="ticker-wrapper">
+                <div class="ticker-content" id="ticker-content">
+                    <!-- Dynamic Marquee items injected via JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Symmetric Bento Grid Section -->
+        <section id="bento-overview" class="bento-section">
+            <div class="container">
+                <div class="section-title-block text-center">
+                    <span class="section-number font-mono">01 / ARCHITECTURE</span>
+                    <h2 class="section-title">四大核心战略解读</h2>
+                    <p class="section-subtitle">从开源历史启示到全产业链赋能，拆解公开信的技术哲学</p>
+                </div>
+
+                <!-- Symmetric 2x2 Bento Grid -->
+                <div class="bento-grid symmetric-grid">
+                    <!-- Card 1: Definition -->
+                    <div class="bento-card">
+                        <div class="card-badge"><i class="fa-solid fa-terminal"></i> 术语定义</div>
+                        <h3>何谓“开放权重 (Open Weights)”？</h3>
+                        <p class="card-text">
+                            开放权重模型是指任何人均可自由下载、审查、修改并运行在其自身基础设施之上的人工智能模型。它超越了简单的 API 接口调用，赋予机构终极的“技术主权”。
+                        </p>
+                        <div class="command-box font-mono">
+                            <span class="prompt">$</span> git clone <span class="cmd-highlight">open-weights-model</span> --inspect --modify --run-local
+                        </div>
+                    </div>
+
+                    <!-- Card 2: Economic Sustainability -->
+                    <div class="bento-card">
+                        <div class="card-badge"><i class="fa-solid fa-chart-pie"></i> 经济可持续性</div>
+                        <h3>任务与模型精准匹配</h3>
+                        <p class="card-text">
+                            不必为日常微小任务支付昂贵的前沿 API 费用。把超大规模能力留给真正的前沿难题，在工厂、医院与学校部署高效专有模型。
+                        </p>
+                    </div>
+
+                    <!-- Card 3: Defense & Security -->
+                    <div class="bento-card">
+                        <div class="card-badge"><i class="fa-solid fa-shield-halved"></i> 开放即安全</div>
+                        <h3>透明度乃最佳防御</h3>
+                        <p class="card-text">
+                            黑盒系统容易招致“单点故障”。攻击者已在使用 AI，防御者必须拥有可审查的开放模型来进行漏洞排查与红队测试。
+                        </p>
+                    </div>
+
+                    <!-- Card 4: Distillation -->
+                    <div class="bento-card">
+                        <div class="card-badge"><i class="fa-solid fa-atom"></i> 政策立法关键</div>
+                        <h3>保护模型蒸馏 (Distillation) 正当研发</h3>
+                        <p class="card-text">
+                            模型蒸馏（利用大模型输出引导优化小模型）是开源软件运动以来继承的科学研发传统。政策制定者切不可将其与非法盗用混淆，切忌一刀切限制。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Symmetric Reader Section -->
+        <section id="pillars" class="reader-section">
+            <div class="container">
+                <!-- Symmetric Centered Sticky Header Bar for Navigation -->
+                <div class="symmetric-toc-bar">
+                    <span class="toc-bar-title font-mono">章节导航:</span>
+                    <nav id="doc-toc" class="symmetric-toc-nav font-mono">
+                        <a href="#p-intro" class="toc-link active">I. 开源契合</a>
+                        <a href="#p-choice" class="toc-link">II. 领导力标准</a>
+                        <a href="#p-access" class="toc-link">III. 经济纪律</a>
+                        <a href="#p-competition" class="toc-link">IV. 市场竞争</a>
+                        <a href="#p-risk" class="toc-link">V. 防御安全</a>
+                        <a href="#p-policy" class="toc-link">VI. 保护蒸馏</a>
+                        <a href="#p-conclusion" class="toc-link">VII. 结语</a>
+                    </nav>
+                    <button id="btn-copy-article" class="btn-aside">
+                        <i class="fa-regular fa-copy"></i> 复制全文
+                    </button>
+                </div>
+
+                <!-- Centered Symmetrical Editorial Article -->
+                <article class="editorial-article symmetric-article">
+                    <header class="article-header text-center">
+                        <div class="article-tag">全景社论与公开信全文</div>
+                        <h1 class="article-title font-serif">开放权重与美国人工智能领导力</h1>
+                        <div class="article-byline justify-center">
+                            <span><i class="fa-solid fa-building-columns"></i> 全球 50+ 科技领袖联合声明</span>
+                            <span class="dot">•</span>
+                            <span><i class="fa-regular fa-clock"></i> 2026 年 7 月 24 日</span>
+                        </div>
+                    </header>
+
+                    <!-- Part 1 -->
+                    <div id="p-intro" class="article-section">
+                        <h2 class="section-heading"><span class="heading-num font-mono">01.</span> 开源软件历史革命的契合</h2>
+                        <p class="paragraph drop-cap font-serif">
+                            20 世纪 80 年代，早期开源软件先驱质疑了当时盛行的观点——即“只有在公司对代码进行严格控制的情况下，软件才能进步”。这场运动推动建立了一个透明的生态系统，全球开发者都可以在其中研究、修改和改进软件。
+                        </p>
+                        <p class="paragraph font-serif">
+                            如今，由开源社区开发的软件支撑着大部分互联网，并构成全球最大科技公司、美国军方以及开展科学研究、网络安全和其他关键任务的联邦机构所使用系统的基础。开源所做的不仅仅是降低软件成本；它创造了一个共享的知识基石，整代工程师和创业者在此之上构建了他们的制度主权。
+                        </p>
+
+                        <blockquote class="editorial-quote font-serif text-center">
+                            “开源不仅降低了软件成本；它创造了一个共享的知识基石，整代工程师和创业者在此之上构建了他们的制度主权。”
+                        </blockquote>
+                    </div>
+
+                    <!-- Part 2 -->
+                    <div id="p-choice" class="article-section">
+                        <h2 class="section-heading"><span class="heading-num font-mono">02.</span> 人工智能领导力的核心抉择</h2>
+                        <p class="paragraph font-serif">
+                            人工智能领域如今正面临类似的抉择。衡量我们 AI 领导力的标准，不在于是否拥有某一个前沿 AI 模型，而在于能否建立一个强大、开放且能渗透到各个领域的生态系统。这对于在全国范围内创造创新与繁荣机遇至关重要。
+                        </p>
+                        <p class="paragraph font-serif">
+                            这需要扩大人工智能的获取途径、鼓励良性竞争、打造健壮的应用层，并赋予人们对其所依赖技术更大的掌控力。开放权重模型——即任何人都可以下载、检查、修改并在自身基础设施上运行的 AI 模型——正是这一基石的核心组成部分，因为它们使先进 AI 变得更加普惠、更具适应性且更易获取。
+                        </p>
+                    </div>
+
+                    <!-- Part 3 -->
+                    <div id="p-access" class="article-section">
+                        <h2 class="section-heading"><span class="heading-num font-mono">03.</span> 拓展 AI 经济与经济可持续性</h2>
+                        <p class="paragraph font-serif">
+                            开放权重拓展了进入 AI 经济的路径。初创企业、成熟公司、高校及公共机构无需从零开始训练模型，也不必为每项任务支付昂贵的前沿模型价格。
+                        </p>
+                        <p class="paragraph font-serif">
+                            开放权重让每个组织都能以恰当的成本为恰当的任务匹配恰当的模型，将前沿规模的能力留给真正的前沿难题，而在其他各个场景运行高效、专用的模型。正是这种资源使用的纪律性，使得 AI 在扩展到数十亿项日常任务时具备经济上的可持续性。把 AI 融入工厂、医院、农场、课堂及街头小店的日常工作流中，才能赢得 AI 时代。
+                        </p>
+                    </div>
+
+                    <!-- Part 4 -->
+                    <div id="p-competition" class="article-section">
+                        <h2 class="section-heading"><span class="heading-num font-mono">04.</span> 强化市场竞争与自主控制</h2>
+                        <p class="paragraph font-serif">
+                            开放权重强化了市场竞争，而竞争正是确保人工智能的收益被广泛共享、而非集中在少数巨头手中的关键。通过允许众多机构构建、调整和部署先进模型，开放权重不仅在模型开发者之间创造了竞争，也在云芯片、应用及服务层引发了竞争。这种竞争激发了创新，降低了成本，并将 AI 的红利广泛普及到整个经济体中。
+                        </p>
+                        <p class="paragraph font-serif">
+                            开放权重也赋予客户更大的掌控权。当组织投资 AI 时，他们希望确保自己不会被单一供应商绑定，也不会随时间推移丢失积累的技术与能力。开放权重模型提供了这一保障，允许组织掌控自身数据，根据业务需求评估和适配模型，并在所需的任何环境中进行部署。
+                        </p>
+                    </div>
+
+                    <!-- Part 5 -->
+                    <div id="p-risk" class="article-section">
+                        <h2 class="section-heading"><span class="heading-num font-mono">05.</span> 防御性安全与红队测试</h2>
+                        <p class="paragraph font-serif">
+                            不可否认，开放权重带来了明确而现实的风险。权重一旦发布，就脱离了原始开发者的控制，且修改版本难以追踪或逆转。然而，应对这一风险的正确方式绝不是禁止开放权重。
+                        </p>
+                        <p class="paragraph font-serif">
+                            在一个网络安全攻击者普遍使用先进 AI 的世界里，防御者同样需要获取具备相当能力的模型，以便检测、模拟和应对新兴威胁。开放模型拓宽了防御能力，提高了透明度，并使漏洞能够被众多团队共同发现和修复。完全依赖封闭模型本质上并不安全：它们可能被入侵、滥用，或者以门外汉无法察觉的方式失效。
+                        </p>
+                    </div>
+
+                    <!-- Part 6 -->
+                    <div id="p-policy" class="article-section">
+                        <h2 class="section-heading"><span class="heading-num font-mono">06.</span> 政策指南与保护模型蒸馏 (Distillation)</h2>
+                        <p class="paragraph font-serif">
+                            强大的 AI 生态系统绝非理所当然。政策制定者拥有采取行动的重要时机。这包括为初创公司和研究人员扩大算力获取渠道，投资共享训练资产，并通过避免出台扼杀竞争的限制性政策来保持多元化。
+                        </p>
+                        <p class="paragraph font-serif">
+                            在塑造这一生态系统时，政策制定者应谨防将正当的模型开发技术与违法盗用混为一谈。模型蒸馏（Distillation，即利用一个模型的输出来帮助训练或改进另一个模型）是一种被广泛采用的模型改进与验证技术。它继承了学习、借鉴与改进现有技术的悠久传统。
+                        </p>
+                    </div>
+
+                    <!-- Part 7 -->
+                    <div id="p-conclusion" class="article-section">
+                        <h2 class="section-heading"><span class="heading-num font-mono">07.</span> 结语：共建繁荣的人工智能未来</h2>
+                        <p class="paragraph font-serif text-lead">
+                            人工智能时代可以是一个繁荣的时代。只要做出正确的选择，开放权重的 AI 就能扩大机遇、强化竞争、延续科技领导地位、规避潜在风险，并确保这一非凡技术带来的红利被经济体广泛共享。
+                        </p>
+                        <div class="conclusion-box font-serif text-center">
+                            这样一个未来值得去打造，而我们应当在这个未来的建设中发挥引领作用。
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Technical Paradigm Matrix Section -->
+        <section id="comparison" class="matrix-section">
+            <div class="container">
+                <div class="section-title-block text-center">
+                    <span class="section-number font-mono">02 / COMPARISON</span>
+                    <h2 class="section-title">开放权重 vs 封闭 API 范式对比</h2>
+                    <p class="section-subtitle">全面客观评价企业选择技术路线时的核心维度</p>
+                </div>
+
+                <div class="editorial-table-container">
+                    <table class="editorial-table font-serif">
+                        <thead>
+                            <tr>
+                                <th>评价维度</th>
+                                <th class="col-highlight">开放权重 (Open Weights)</th>
+                                <th>封闭 API (Closed API)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="dim-title font-sans">部署与技术主权</td>
+                                <td class="col-highlight">完全私有化部署，自主控制权重、运行设备与修改权限。</td>
+                                <td>受限于第三方云端接口，依赖服务商连通性与服务条款。</td>
+                            </tr>
+                            <tr>
+                                <td class="dim-title font-sans">数据隐私与合规</td>
+                                <td class="col-highlight">敏感数据绝不出本地网络，合规风险可控。</td>
+                                <td>数据需传输给外部服务商，存在潜在隐私泄露风控隐患。</td>
+                            </tr>
+                            <tr>
+                                <td class="dim-title font-sans">经济可持续性</td>
+                                <td class="col-highlight">无 Token 计费膨胀，可通过模型蒸馏定制专属小模型。</td>
+                                <td>按调用量按次计费，随着海量日常任务扩展成本激增。</td>
+                            </tr>
+                            <tr>
+                                <td class="dim-title font-sans">安全审计与防御</td>
+                                <td class="col-highlight">透明开放，全球安全专家可开展红队测试与漏洞审计。</td>
+                                <td>内部黑盒结构，外部无法检查漏洞，易形成单点失效。</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Official PDF Logo Wall Section -->
+        <section id="signatories" class="signatories-section">
+            <div class="container">
+                <div class="section-title-block text-center">
+                    <span class="section-number font-mono">03 / SIGNATORIES</span>
+                    <h2 class="section-title">50+ 联合署名机构全景墙</h2>
+                    <p class="section-subtitle">忠实还原 PDF 原文第 3 页官方矢量 Logo 墙呈现方式</p>
+                </div>
+
+                <!-- Symmetric Search & Filters -->
+                <div class="filter-bar text-center">
+                    <div class="search-field font-mono mx-auto">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="text" id="signatory-search" placeholder="搜索签署机构 (如 OpenAI, Meta, NVIDIA, AMD, YC...)">
+                    </div>
+                    <div class="filter-pills justify-center" id="filter-pills">
+                        <button class="pill-btn active" data-cat="all">全部机构 (<span id="total-count">0</span>)</button>
+                        <button class="pill-btn" data-cat="bigtech">科技巨头</button>
+                        <button class="pill-btn" data-cat="chip">芯片与硬件</button>
+                        <button class="pill-btn" data-cat="model">前沿大模型</button>
+                        <button class="pill-btn" data-cat="dev">开发者与开源</button>
+                        <button class="pill-btn" data-cat="vc">创投与加速器</button>
+                    </div>
+                </div>
+
+                <!-- PDF Style Official Logo Wall Container -->
+                <div class="logo-wall-card">
+                    <div class="logo-wall-grid" id="logo-wall-grid">
+                        <!-- Rendered by JS matching PDF Page 3 grid -->
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Editorial Footer -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-brand text-center">
+                <h3>OPEN WEIGHTS MANIFESTO</h3>
+                <p>开放权重与人工智能领导力宣言（中文精译与深度解读）</p>
+            </div>
+            <div class="footer-meta font-mono text-center">
+                <p>声明：本页面依据 2026 年 7 月 24 日由全球 50+ 科技机构联合署名之公开信文件整理制作。</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast-box font-mono">已成功复制内容</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
